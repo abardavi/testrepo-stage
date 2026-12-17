@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi8/ubi-minimal:8.10-1788917281
+FROM registry.access.redhat.com/ubi8/ubi-minimal:8.10-1797496006
 
 COPY --chmod=755 entrypoint.sh /entrypoint.sh
 
